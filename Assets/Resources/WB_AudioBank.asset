@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb6362193712649dc80edb127daebc2b, type: 3}
+  m_Name: WB_AudioBank
+  m_EditorClassIdentifier: WaterBalloonWar::WaterBalloonWar.Audio.AudioBank
+  Throw: {fileID: 8300000, guid: 2ebc8141eed484a5aa0a84c7e836df61, type: 3}
+  Pop: {fileID: 8300000, guid: ca8b9170ec9754b2d86ff3528cd1ac6c, type: 3}
+  Splash: {fileID: 8300000, guid: c44a94212e3b14f0b94650d22e945211, type: 3}
+  BigSplash: {fileID: 8300000, guid: 24eb9b227ab4142eab1df88df9df6cff, type: 3}
+  Hit: {fileID: 8300000, guid: 5cc685da748564d048c71f93091176a8, type: 3}
+  Soaked: {fileID: 8300000, guid: ac71e5f0e0e0448b6b5b0ce79582e84e, type: 3}
+  Dodge: {fileID: 8300000, guid: 3b3cc0fb1443648178e139f6898e3f30, type: 3}
+  Refill: {fileID: 8300000, guid: cb63a638d39ec46c18487171174baea0, type: 3}
+  Slide: {fileID: 8300000, guid: 2bb0c5fc9a49447b88bdbc364e79bff8, type: 3}
+  Bucket: {fileID: 8300000, guid: b01bed5c682bd435bb11c405f86585b7, type: 3}
+  Jet: {fileID: 8300000, guid: 9b749673187384750aa32cdbf6be7829, type: 3}
+  Ambience: {fileID: 8300000, guid: a9e14cd92fdfc4025962eb42d34065c5, type: 3}
+  Gull: {fileID: 8300000, guid: 88e4ad1ca33a44a15bfa3e19466f2fea, type: 3}
+  Count: {fileID: 8300000, guid: c7ca70c66d0124268911363e8e35de22, type: 3}
+  Go: {fileID: 8300000, guid: 7be4d4c2b0cc04e42b425addbdffb952, type: 3}
+  Victory: {fileID: 8300000, guid: c7660ce142f7a41e088de39b358a25d3, type: 3}
+  Defeat: {fileID: 8300000, guid: ceaba17a5767c4eb7831718238203e07, type: 3}
+  Click: {fileID: 8300000, guid: b52eb44dfa5b84b67b6ba6211d996417, type: 3}
+  MenuMusic: {fileID: 8300000, guid: af07f174e6fe6452894da892f8629244, type: 3}
+  BattleMusic: {fileID: 8300000, guid: 2d2b8f451f9b54c09a256aec5f3f6795, type: 3}
+  MusicVolume: 0.45
